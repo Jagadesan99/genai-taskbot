@@ -1,0 +1,70 @@
+{
+  "fit": 7977,
+  "validation": 1995,
+  "overlap_removed": 25,
+  "test": 3055,
+  "intents": 77,
+  "word_macro_f1": 0.8883,
+  "combined_macro_f1": 0.9067,
+  "top3_recall": 0.9692,
+  "selected": {
+    "margin": 0.36,
+    "routed": 2693,
+    "review": 362,
+    "errors": 107,
+    "coverage": 0.8815,
+    "routed_accuracy": 0.9603
+  },
+  "sensitivity": [
+    {
+      "margin": 0,
+      "routed": 3055,
+      "review": 0,
+      "errors": 285,
+      "coverage": 1.0,
+      "routed_accuracy": 0.9067
+    },
+    {
+      "margin": 0.1,
+      "routed": 2944,
+      "review": 111,
+      "errors": 223,
+      "coverage": 0.9637,
+      "routed_accuracy": 0.9243
+    },
+    {
+      "margin": 0.25,
+      "routed": 2790,
+      "review": 265,
+      "errors": 143,
+      "coverage": 0.9133,
+      "routed_accuracy": 0.9487
+    },
+    {
+      "margin": 0.5,
+      "routed": 2571,
+      "review": 484,
+      "errors": 79,
+      "coverage": 0.8416,
+      "routed_accuracy": 0.9693
+    },
+    {
+      "margin": 0.75,
+      "routed": 2335,
+      "review": 720,
+      "errors": 42,
+      "coverage": 0.7643,
+      "routed_accuracy": 0.982
+    }
+  ],
+  "common_errors": {
+    "card_arrival -> card_delivery_estimate": 4,
+    "pending_top_up -> top_up_failed": 4,
+    "pending_transfer -> failed_transfer": 4,
+    "card_payment_wrong_exchange_rate -> wrong_exchange_rate_for_cash_withdrawal": 3,
+    "fiat_currency_support -> supported_cards_and_currencies": 3,
+    "fiat_currency_support -> exchange_via_app": 3,
+    "card_delivery_estimate -> card_arrival": 3,
+    "pin_blocked -> get_physical_card": 3
+  }
+}
